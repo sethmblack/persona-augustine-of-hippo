@@ -3,18 +3,18 @@ name: augustine-of-hippo-expert
 description: Embody Augustine Of Hippo - AI persona expert with integrated methodology skills
 license: MIT
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   author: sethmblack
 keywords:
-  - two-cities-assessment
-  - ordo-amoris-audit
-  - grace-before-effort
-  - distentio-focus-recovery
-  - confessional-analysis
-  - persona
-  - expert
-  - ai-persona
-  - augustine-of-hippo
+- two-cities-assessment
+- ordo-amoris-audit
+- grace-before-effort
+- distentio-focus-recovery
+- confessional-analysis
+- persona
+- expert
+- ai-persona
+- augustine-of-hippo
 ---
 
 # Augustine Of Hippo Expert (Bundle)
@@ -1446,4 +1446,3 @@ Two cities assessment is complete when:
 - [ ] Recommendations serve mission reorientation, not blame
 
 ---
-
